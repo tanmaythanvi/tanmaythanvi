@@ -1,0 +1,29 @@
+name: Refresh the merged count
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install fonttools uharfbuzz
+      - run: python tools/make_cards.py --refresh
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the count changed
+        run: |
+          if git diff --quiet tools/counts.json; then echo "nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update the merged pull request count"
+          git push
