@@ -1,15 +1,19 @@
 {
- "CursorTouch/Windows-MCP": 25,
- "jianchang512/pyvideotrans": 10,
+ "CursorTouch/Windows-MCP": 32,
+ "genspark-ai/genoffice": 13,
+ "jianchang512/pyvideotrans": 11,
+ "thedotmack/claude-mem": 7,
+ "zhayujie/CowAgent": 7,
  "danielgatis/rembg": 5,
- "thedotmack/claude-mem": 5,
- "zhayujie/CowAgent": 4,
- "harry0703/MoneyPrinterTurbo": 2,
- "MervinPraison/PraisonAI": 2,
- "ultralytics/ultralytics": 2,
+ "harry0703/MoneyPrinterTurbo": 3,
+ "MervinPraison/PraisonAI": 3,
+ "ultralytics/ultralytics": 3,
+ "openfilm/openfilm": 2,
+ "QuentinFuxa/WhisperLiveKit": 2,
  "chidiwilliams/buzz": 1,
- "genspark-ai/genoffice": 1,
  "ifixai-ai/iFixAi": 1,
+ "infiniflow/ragflow": 1,
  "langbot-app/LangBot": 1,
- "nextlevelbuilder/ui-ux-pro-max-skill": 1
+ "nextlevelbuilder/ui-ux-pro-max-skill": 1,
+ "pipecat-ai/pipecat": 1
 }
