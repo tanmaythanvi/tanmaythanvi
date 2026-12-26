@@ -10,7 +10,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3Atanmaythanvi+-user%3Atanmaythanvi&type=pullrequests"><picture>
     <source media="(max-width: 900px)" srcset="assets/merged-phone.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/merged-dark.svg">
-    <img src="assets/merged-light.svg" width="100%" alt="94 pull requests merged into 17 open-source AI projects">
+    <img src="assets/merged-light.svg" width="100%" alt="128 pull requests merged into 23 open-source AI projects">
   </picture></a>
 </p>
 
