@@ -1,5 +1,5 @@
 {
- "genspark-ai/genoffice": 34,
+ "genspark-ai/genoffice": 38,
  "CursorTouch/Windows-MCP": 32,
  "jianchang512/pyvideotrans": 13,
  "zhayujie/CowAgent": 9,
@@ -10,18 +10,19 @@
  "harry0703/MoneyPrinterTurbo": 3,
  "MervinPraison/PraisonAI": 3,
  "ultralytics/ultralytics": 3,
+ "chidiwilliams/buzz": 2,
  "modelscope/FunASR": 2,
  "openfilm/openfilm": 2,
  "QuentinFuxa/WhisperLiveKit": 2,
  "backnotprop/plannotator": 1,
  "career-ops-hq/career-ops": 1,
- "chidiwilliams/buzz": 1,
  "ifixai-ai/iFixAi": 1,
  "infiniflow/ragflow": 1,
  "langbot-app/LangBot": 1,
  "milind-soni/OpenMausBot": 1,
  "nextlevelbuilder/ui-ux-pro-max-skill": 1,
  "pipecat-ai/pipecat": 1,
+ "rohitg00/agentmemory": 1,
  "StarTrail-org/LEANN": 1,
  "Thysrael/Horizon": 1
 }
